@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../VSBasicDemo.Business/VSBasicDemo.Business.vbproj" />
+  <Project Path="../VSBasicDemo.Data/VSBasicDemo.Data.vbproj" />
+  <Project Path="../VSBasicDemo.Entities/VSBasicDemo.Entities.vbproj" />
+  <Project Path="VSBasicDemo.vbproj" />
+</Solution>
